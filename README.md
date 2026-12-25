@@ -150,19 +150,19 @@ This data model connects order information with individual sales transactions, e
 
 The dashboard provides an overview of business performance through the following KPIs and visualizations:
 
-- Total Number of Records
-- Total Quantity Sold
-- Total Sales Amount
-- Overall Profit
-- Sum of AVG
-- Category-wise Profit Comparison
-- Percentage Contribution of Profit by Category
-- Sub-Category Profit Analysis
-- Category-wise Quantity Analysis
-- Customer Payment Mode Distribution
-- Month-wise Profit Trends
-- Quarterly Selection (Qtr 1, Qtr 2, Qtr 3, Qtr 4)
-- State-wise Data Filtering
+1. Total Number of Records
+2. Total Quantity Sold
+3. Total Sales Amount
+4. Overall Profit
+5. Sum of AVG
+6. Category-wise Profit Comparison
+7. Percentage Contribution of Profit by Category
+8. Sub-Category Profit Analysis
+9. Category-wise Quantity Analysis
+10. Customer Payment Mode Distribution
+11. Month-wise Profit Trends
+12. Quarterly Selection (Qtr 1, Qtr 2, Qtr 3, Qtr 4)
+13. State-wise Data Filtering
 
 ## Key Objectives
 
@@ -181,7 +181,7 @@ The repository is structured as follows:
 
 ```
 ├── Background Image/
-│   └── Gradient.JPG
+│   └── Gradient.jpg
 │
 ├── Datasets/
 │   ├── Details.csv
@@ -189,6 +189,7 @@ The repository is structured as follows:
 │
 ├── Screenshots/
 │   ├── screenshot1.PNG
+│   ├── screenshot10.PNG
 │   ├── screenshot2.PNG
 │   ├── screenshot3.PNG
 │   ├── screenshot4.PNG
@@ -196,8 +197,7 @@ The repository is structured as follows:
 │   ├── screenshot6.PNG
 │   ├── screenshot7.PNG
 │   ├── screenshot8.PNG
-│   ├── screenshot9.PNG
-│   └── screenshot10.PNG
+│   └── screenshot9.PNG
 │
 ├── Ecommerce Sales Dashboard.pbix
 │
