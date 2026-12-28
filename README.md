@@ -1,4 +1,4 @@
-+# Ecommerce Sales Dashboard
+# Ecommerce Sales Dashboard
 
 ## Project Overview
 
@@ -90,14 +90,14 @@ The dashboard provides an overview of business performance through the following
 The repository is structured as follows:
 
 ```
-├── Background Image/
+Background Image/
 │   └── Gradient.jpg
 │
-├── Datasets/
+Datasets/
 │   ├── Details.csv
 │   └── Orders.csv
 │
-├── Screenshots/
+Screenshots/
 │   ├── screenshot1.PNG
 │   ├── screenshot10.PNG
 │   ├── screenshot2.PNG
@@ -122,7 +122,7 @@ The following screenshots showcase the interactive dashboard, highlighting overa
 
 The main dashboard provides a consolidated view of E-Commerce business performance, displaying key metrics and visualizations related to sales, profit, product categories, payment preferences and monthly trends.
 
-![Dashboard Overview](Screenshots/screenshot 1.PNG)
+![Dashboard Overview](Screenshots/screenshot1.PNG)
 
 ### 2. Quarterly Performance Analysis
 
