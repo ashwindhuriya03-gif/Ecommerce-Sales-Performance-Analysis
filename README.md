@@ -48,7 +48,7 @@ The datasets consist of 4,355 transaction records and 1,250 unique orders, with 
 
 ## Data Modelling
 
-A relationship was established between the two datasets using the shared Order ID field.
+A relationship was established between the two datasets using the shared `Order ID` field.
 
 - Orders table: One side
 - Details table: Many side
@@ -144,7 +144,7 @@ The dashboard includes interactive quarterly filters to analyse business perform
 
 ![Quarter 4 Analysis](Screenshots/screenshot5.PNG)
 
-### 3. State-wise Performance Analysis
+### 3. State-Wise Performance Analysis
 
 An interactive state slicer allows users to filter the dashboard based on individual Indian states and examine their respective sales and profitability.
 
