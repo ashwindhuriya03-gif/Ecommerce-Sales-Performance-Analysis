@@ -109,9 +109,9 @@ Screenshots/
 │   ├── screenshot8.PNG
 │   └── screenshot9.PNG
 │
-├── Ecommerce Sales Dashboard.pbix
+Ecommerce Sales Dashboard.pbix
 │
-└── README.md
+README.md
 ```
 
 ## Dashboard Preview
