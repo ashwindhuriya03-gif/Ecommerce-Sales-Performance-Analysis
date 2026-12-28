@@ -1,4 +1,4 @@
-# Ecommerce Sales Dashboard
++# Ecommerce Sales Dashboard
 
 ## Project Overview
 
@@ -113,6 +113,60 @@ The repository is structured as follows:
 │
 └── README.md
 ```
+
+## Dashboard Preview
+
+The following screenshots showcase the interactive dashboard, highlighting overall sales performance, quarterly trends and state-wise analysis.
+
+### 1. Overall Dashboard
+
+The main dashboard provides a consolidated view of E-Commerce business performance, displaying key metrics and visualizations related to sales, profit, product categories, payment preferences and monthly trends.
+
+![Dashboard Overview](Screenshots/screenshot1.PNG)
+
+### 2. Quarterly Performance Analysis
+
+The dashboard includes interactive quarterly filters to analyse business performance across different quarters of the year.
+
+**Quarter 1 (Q1)**
+
+![Quarter 1 Analysis](Screenshots/screenshot2.PNG)
+
+**Quarter 2 (Q2)**
+
+![Quarter 2 Analysis](Screenshots/screenshot3.PNG)
+
+**Quarter 3 (Q3)**
+
+![Quarter 3 Analysis](Screenshots/screenshot4.PNG)
+
+**Quarter 4 (Q4)**
+
+![Quarter 4 Analysis](Screenshots/screenshot5.PNG)
+
+### 3. State-wise Performance Analysis
+
+An interactive state slicer allows users to filter the dashboard based on individual Indian states and examine their respective sales and profitability.
+
+**State Selection**
+
+![State Selection](Screenshots/screenshot6.PNG)
+
+**Delhi State Analysis**
+
+![Delhi Analysis](Screenshots/screenshot7.PNG)
+
+**Delhi – Quarter 2 Analysis**
+
+![Delhi Q2 Analysis](Screenshots/screenshot8.PNG)
+
+**Haryana State Analysis**
+
+![Haryana Analysis](Screenshots/screenshot9.PNG)
+
+**Haryana – Quarter 4 Analysis**
+
+![Haryana Q4 Analysis](Screenshots/screenshot10.PNG)
 
 ## Learning Outcomes
 
