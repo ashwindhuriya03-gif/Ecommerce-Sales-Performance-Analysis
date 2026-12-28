@@ -122,7 +122,7 @@ The following screenshots showcase the interactive dashboard, highlighting overa
 
 The main dashboard provides a consolidated view of E-Commerce business performance, displaying key metrics and visualizations related to sales, profit, product categories, payment preferences and monthly trends.
 
-![Dashboard Overview](Screenshots/screenshot1.PNG)
+![Dashboard Overview](Screenshots/screenshot_1.PNG)
 
 ### 2. Quarterly Performance Analysis
 
