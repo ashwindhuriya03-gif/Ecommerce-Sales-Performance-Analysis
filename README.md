@@ -1,4 +1,4 @@
-# Ecommerce Sales Dashboard
+# Ecommerce Sales Performance Dashboard
 
 ## Project Overview
 
